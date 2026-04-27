@@ -3,7 +3,11 @@ import os
 from pathlib import Path
 
 #configuro entorno
-carpeta_objetivo = Path.home() / "Downloads"
+#carpeta_objetivo = Path.home() / "Downloads"
+#limpio el texto para usarlo como ruta
+carpeta_objetivo = input("Ingrese ruta del directorio: ").strip()
+#convierto el string limpio de ruta en objeto Path
+carpeta_objetivo = Path(carpeta_objetivo).expanduser()
 
 #definimos categorias de extension
 categorias = {
